@@ -14,5 +14,6 @@ press ctrl + alt + s to play / pause
 press ctrl + alt + r to reset
 
 or just press the buttons on the overlay
+i just made this shit coz i couldnt find a stopwatch so i made my own 
 
 <img width="1618" height="1079" alt="image" src="https://github.com/user-attachments/assets/73d3e2fc-4276-406b-912e-d83aed9b309c" />
